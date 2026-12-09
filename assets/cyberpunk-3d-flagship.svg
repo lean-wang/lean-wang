@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#070214"/>
+      <stop offset="60%" stop-color="#11052C"/>
+      <stop offset="100%" stop-color="#061626"/>
+    </linearGradient>
+  </defs>
+
+  <polygon points="18,2 1172,2 1198,28 1198,248 28,248 2,222 2,18" fill="url(#cardBg)" stroke="#00F0FF" stroke-width="2" stroke-opacity="0.65"/>
+  <polygon points="18,2 340,2 326,10 18,10" fill="#FCEE0A"/>
+  <polygon points="940,248 1198,248 1198,240 952,240" fill="#FF0055"/>
+
+  <!-- Badge & Title -->
+  <rect x="42" y="28" width="326" height="24" rx="3" fill="#FF0055" fill-opacity="0.18" stroke="#FF0055" stroke-width="1.2"/>
+  <text x="54" y="44" fill="#FF4D88" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">★ FLAGSHIP OPEN-SOURCE // APACHE-2.0</text>
+
+  <text x="42" y="92" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="1.2">embodied-dobot / <tspan fill="#00F0FF">dobot-nexus</tspan></text>
+
+  <text x="42" y="126" fill="#DCEEFF" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">
+    契约驱动、纯 PyTorch 原生、面向生产真机闭环的具身智能训推与部署基础设施
+  </text>
+  <text x="42" y="152" fill="#8FB3D9" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="13.5">
+    Unifying VLA (Pi0.5 / Pi0 / GR00T), World-Action Models (WAM) &amp; Robot-Use Agents from FSDP2 &amp; Online RL to Real Robots.
+  </text>
+
+  <!-- Capability Chips -->
+  <g transform="translate(42, 178)" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">
+    <rect x="0" y="0" width="172" height="28" rx="4" fill="#00F0FF" fill-opacity="0.12" stroke="#00F0FF" stroke-width="1"/>
+    <text x="86" y="18" text-anchor="middle" fill="#00F0FF">Pi0.5 · Pi0 · GR00T</text>
+
+    <rect x="184" y="0" width="232" height="28" rx="4" fill="#FF0055" fill-opacity="0.12" stroke="#FF0055" stroke-width="1"/>
+    <text x="300" y="18" text-anchor="middle" fill="#FF6699">BC → Memory → RECAP → RLToken</text>
+
+    <rect x="428" y="0" width="186" height="28" rx="4" fill="#FCEE0A" fill-opacity="0.12" stroke="#FCEE0A" stroke-width="1"/>
+    <text x="521" y="18" text-anchor="middle" fill="#FCEE0A">RTC + CUDA Graph</text>
+
+    <rect x="626" y="0" width="224" height="28" rx="4" fill="#00FF9C" fill-opacity="0.12" stroke="#00FF9C" stroke-width="1"/>
+    <text x="738" y="18" text-anchor="middle" fill="#00FF9C">LAUNCH REPOSITORY ↗</text>
+  </g>
+
+  <!-- Right 3D Isometric Telemetry Columns -->
+  <g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="1.8s" repeatCount="indefinite"/>
+          <polygon points="964,130 980,138 980,206 964,198" fill="#00F0FF" fill-opacity="0.45" stroke="#00F0FF" stroke-width="1.2"/>
+          <polygon points="980,138 996,130 996,198 980,206" fill="#00F0FF" fill-opacity="0.25" stroke="#00F0FF" stroke-width="1.2"/>
+          <polygon points="980,122 996,130 980,138 964,130" fill="#00F0FF" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="2.15s" repeatCount="indefinite"/>
+          <polygon points="998,102 1014,110 1014,206 998,198" fill="#FF0055" fill-opacity="0.45" stroke="#FF0055" stroke-width="1.2"/>
+          <polygon points="1014,110 1030,102 1030,198 1014,206" fill="#FF0055" fill-opacity="0.25" stroke="#FF0055" stroke-width="1.2"/>
+          <polygon points="1014,94 1030,102 1014,110 998,102" fill="#FF0055" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14; 0,0" dur="2.5s" repeatCount="indefinite"/>
+          <polygon points="1032,76 1048,84 1048,206 1032,198" fill="#FCEE0A" fill-opacity="0.45" stroke="#FCEE0A" stroke-width="1.2"/>
+          <polygon points="1048,84 1064,76 1064,198 1048,206" fill="#FCEE0A" fill-opacity="0.25" stroke="#FCEE0A" stroke-width="1.2"/>
+          <polygon points="1048,68 1064,76 1048,84 1032,76" fill="#FCEE0A" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="2.8499999999999996s" repeatCount="indefinite"/>
+          <polygon points="1066,94 1082,102 1082,206 1066,198" fill="#BD00FF" fill-opacity="0.45" stroke="#BD00FF" stroke-width="1.2"/>
+          <polygon points="1082,102 1098,94 1098,198 1082,206" fill="#BD00FF" fill-opacity="0.25" stroke="#BD00FF" stroke-width="1.2"/>
+          <polygon points="1082,86 1098,94 1082,102 1066,94" fill="#BD00FF" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="3.2s" repeatCount="indefinite"/>
+          <polygon points="1100,64 1116,72 1116,206 1100,198" fill="#00FF9C" fill-opacity="0.45" stroke="#00FF9C" stroke-width="1.2"/>
+          <polygon points="1116,72 1132,64 1132,198 1116,206" fill="#00FF9C" fill-opacity="0.25" stroke="#00FF9C" stroke-width="1.2"/>
+          <polygon points="1116,56 1132,64 1116,72 1100,64" fill="#00FF9C" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
+        </g></g>
+  <text x="1048" y="228" text-anchor="middle" fill="#00F0FF" fill-opacity="0.75" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="1.4">CLUSTER_THROUGHPUT // ACTIVE</text>
+</svg>

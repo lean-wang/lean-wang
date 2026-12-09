@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="100%">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#060211"/>
+      <stop offset="50%" stop-color="#0E0424"/>
+      <stop offset="100%" stop-color="#051322"/>
+    </linearGradient>
+    <linearGradient id="bridgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="50%" stop-color="#FCEE0A"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <filter id="glowC" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="245" rx="14" fill="url(#cBg)"/>
+
+  <!-- Header Strip -->
+  <polygon points="32,18 595,18 609,32 609,44 32,44" fill="#FCEE0A" fill-opacity="0.14"/>
+  <rect x="32" y="18" width="4" height="26" fill="#FCEE0A"/>
+  <text x="48" y="36" fill="#FCEE0A" font-family="'SFMono-Regular', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.6">3D TRAJECTORY // FROM LLM FOUNDATION TO EMBODIED AI INFRA</text>
+  <text x="1164" y="36" text-anchor="end" fill="#00FF9C" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">[ CAREER_EVOLUTION :: ACTIVE ]</text>
+
+  <!-- Node 1: iFLYTEK (Left 3D Monolith + Dossier Card) -->
+  <g><polygon points="24.47,156.0 118.0,210.0 118.0,222.0 24.47,168.0" fill="#1E0310" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="118.0,210.0 211.53,156.0 211.53,168.0 118.0,222.0" fill="#4A0928" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="118.0,102.0 211.53,156.0 118.0,210.0 24.47,156.0" fill="#35061D" stroke="#FF0055" stroke-width="1.8" stroke-opacity="0.85"/><polygon points="62.57,112.0 118.0,144.0 118.0,184.0 62.57,152.0" fill="#1E0310" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.95"/><polygon points="118.0,144.0 173.43,112.0 173.43,152.0 118.0,184.0" fill="#4A0928" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.95"/><polygon points="118.0,80.0 173.43,112.0 118.0,144.0 62.57,112.0" fill="#35061D" stroke="#FF0055" stroke-width="1.8" stroke-opacity="0.95"/><circle cx="118.0" cy="112.0" r="5" fill="#FFFFFF"/></g>
+  <rect x="200" y="66" width="356" height="150" rx="8" fill="#0B041B" fill-opacity="0.92" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.8"/>
+  <rect x="200" y="66" width="6" height="150" rx="3" fill="#FF0055"/>
+  <text x="220" y="92" fill="#FF4D88" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STAGE 01 // PREVIOUS @ iFLYTEK (科大讯飞)</text>
+  <text x="220" y="120" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="17.2" font-weight="800">LLM Pre-Training &amp; Post-Training</text>
+  <text x="220" y="147" fill="#B8CBE0" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">大语言模型大规模预训练与后训练全链路研发</text>
+  <text x="220" y="173" fill="#8EAAC8" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ Foundation Pre-training &amp; MoE Compression</text>
+  <text x="220" y="195" fill="#8EAAC8" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ SFT, Reinforcement Learning &amp; Alignment Infra</text>
+
+  <!-- Animated Quantum Data Bridge (Stage 01 -> Stage 02) -->
+  <line x1="556" y1="141" x2="626" y2="141" stroke="url(#bridgeGrad)" stroke-width="3" stroke-dasharray="6 4"/>
+  <polygon points="622,134 636,141 622,148" fill="#00F0FF"/>
+  <circle cx="560" cy="141" r="4.5" fill="#FCEE0A" filter="url(#glowC)">
+    <animate attributeName="cx" values="560;626" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 2: DOBOT ROBOTICS (Right 3D Monolith + Active Dossier Card) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.2s" repeatCount="indefinite"/>
+    <polygon points="608.47,156.0 702.0,210.0 702.0,222.0 608.47,168.0" fill="#031722" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="702.0,210.0 795.53,156.0 795.53,168.0 702.0,222.0" fill="#093B54" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="702.0,102.0 795.53,156.0 702.0,210.0 608.47,156.0" fill="#062A3D" stroke="#00F0FF" stroke-width="1.8" stroke-opacity="0.85"/><polygon points="646.57,112.0 702.0,144.0 702.0,184.0 646.57,152.0" fill="#031722" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.95"/><polygon points="702.0,144.0 757.43,112.0 757.43,152.0 702.0,184.0" fill="#093B54" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.95"/><polygon points="702.0,80.0 757.43,112.0 702.0,144.0 646.57,112.0" fill="#062A3D" stroke="#00F0FF" stroke-width="1.8" stroke-opacity="0.95"/><circle cx="702.0" cy="112.0" r="5" fill="#FFFFFF"/>
+  </g>
+  <rect x="784" y="66" width="382" height="150" rx="8" fill="#061322" fill-opacity="0.94" stroke="#00F0FF" stroke-width="1.8"/>
+  <rect x="784" y="66" width="6" height="150" rx="3" fill="#00F0FF"/>
+  <circle cx="804" cy="88" r="4.5" fill="#00FF9C">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="816" y="92" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STAGE 02 // CURRENT @ DOBOT (越疆科技)</text>
+  <text x="804" y="120" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="17.2" font-weight="800">Embodied Pre-Training &amp; Training Infra</text>
+  <text x="804" y="147" fill="#D4EEFF" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">负责具身智能基座预训练与大规模训练框架搭建</text>
+  <text x="804" y="173" fill="#8FD0F0" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ VLA &amp; World-Action Models (WAM) Pre-training</text>
+  <text x="804" y="195" fill="#8FD0F0" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ Dobot Nexus Framework (FSDP2 / Online RL / RTC)</text>
+
+  <rect x="1" y="1" width="1198" height="243" rx="14" fill="none" stroke="#FCEE0A" stroke-opacity="0.32" stroke-width="2"/>
+</svg>

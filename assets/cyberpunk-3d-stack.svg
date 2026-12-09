@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="100%">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05020F"/>
+      <stop offset="50%" stop-color="#0C0420"/>
+      <stop offset="100%" stop-color="#050210"/>
+    </linearGradient>
+    <pattern id="gridDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#00F0FF" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="beamGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="490" rx="14" fill="url(#stackBg)"/>
+  <rect width="1200" height="490" rx="14" fill="url(#gridDots)"/>
+
+  <!-- Section Header -->
+  <polygon points="36,20 430,20 444,34 444,46 36,46" fill="#00F0FF" fill-opacity="0.14"/>
+  <rect x="36" y="20" width="4" height="26" fill="#FCEE0A"/>
+  <text x="52" y="38" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.8">3D ISOMETRIC ARCHITECTURE // FULL-STACK EMBODIED AI</text>
+  <text x="1156" y="38" text-anchor="end" fill="#FF0055" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">[ TELEMETRY :: 4-TIER_SYNC ]</text>
+
+  <!-- Central Vertical Quantum Data Spine -->
+  <line x1="290.0" y1="368.0" x2="290.0" y2="156.0" stroke="#00F0FF" stroke-width="2.5" stroke-opacity="0.45" filter="url(#beamGlow)"/>
+
+  <!-- 3D Isometric Extruded Slabs + Spec Cards -->
+  <line x1="290.0" y1="274.0" x2="290.0" y2="50.0" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.32" stroke-dasharray="4 4"/><line x1="470.13" y1="378.0" x2="470.13" y2="154.0" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.32" stroke-dasharray="4 4"/><line x1="290.0" y1="482.0" x2="290.0" y2="258.0" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.32" stroke-dasharray="4 4"/><line x1="109.87" y1="378.0" x2="109.87" y2="154.0" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.32" stroke-dasharray="4 4"/><polygon points="85.62,360.0 290.0,478.0 290.0,496.0 85.62,378.0" fill="#110322" stroke="#BD00FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,478.0 494.38,360.0 494.38,378.0 290.0,496.0" fill="#26084A" stroke="#BD00FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,242.0 494.38,360.0 290.0,478.0 85.62,360.0" fill="#1A0633" fill-opacity="0.90" stroke="#BD00FF" stroke-width="2.0"/><polygon points="290.0,283.3 422.85,360.0 290.0,436.7 157.15,360.0" fill="none" stroke="#BD00FF" stroke-width="1.0" stroke-opacity="0.45" stroke-dasharray="5 4"/><circle cx="290.0" cy="360.0" r="5.5" fill="#BD00FF"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle><polyline points="494.38,360.0 528,410.0 585,410.0" fill="none" stroke="#BD00FF" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="494.38" cy="360.0" r="3.8" fill="#BD00FF"/>
+        <g>
+          <rect x="585" y="370" width="572" height="80" rx="6" fill="#090418" fill-opacity="0.92" stroke="#BD00FF" stroke-width="1.5" stroke-opacity="0.75"/>
+          <rect x="585" y="370" width="6" height="80" rx="3" fill="#BD00FF"/>
+          <text x="605" y="392" fill="#BD00FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">LAYER 01 // PHYSICAL EXECUTION &amp; EDGE RUNTIME</text>
+          <text x="605" y="416" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700">Low-Latency Inference &amp; Real-Robot Control</text>
+          <text x="605" y="437" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">Train-Infer RTC (TTAC / PiGDM) · Dynamic CUDA Graph · ATOM 18D &amp; Dual-Arm 14D</text>
+        </g><polygon points="85.62,294.0 290.0,412.0 290.0,430.0 85.62,312.0" fill="#171402" stroke="#FCEE0A" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,412.0 494.38,294.0 494.38,312.0 290.0,430.0" fill="#332C07" stroke="#FCEE0A" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,176.0 494.38,294.0 290.0,412.0 85.62,294.0" fill="#241F05" fill-opacity="0.90" stroke="#FCEE0A" stroke-width="2.0"/><polygon points="290.0,217.3 422.85,294.0 290.0,370.7 157.15,294.0" fill="none" stroke="#FCEE0A" stroke-width="1.0" stroke-opacity="0.45" stroke-dasharray="5 4"/><circle cx="290.0" cy="294.0" r="5.5" fill="#FCEE0A"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle><polyline points="494.38,294.0 528,312.0 585,312.0" fill="none" stroke="#FCEE0A" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="494.38" cy="294.0" r="3.8" fill="#FCEE0A"/>
+        <g>
+          <rect x="585" y="272" width="572" height="80" rx="6" fill="#090418" fill-opacity="0.92" stroke="#FCEE0A" stroke-width="1.5" stroke-opacity="0.75"/>
+          <rect x="585" y="272" width="6" height="80" rx="3" fill="#FCEE0A"/>
+          <text x="605" y="294" fill="#FCEE0A" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">LAYER 02 // DISTRIBUTED ML INFRASTRUCTURE</text>
+          <text x="605" y="318" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700">Large-Scale Training &amp; Artifact Contracts</text>
+          <text x="605" y="339" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">PyTorch FSDP2 · Megatron-Core Hybrid Parallel · Ray Cluster · Schema v2 Artifacts</text>
+        </g><polygon points="85.62,228.0 290.0,346.0 290.0,364.0 85.62,246.0" fill="#1C030F" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,346.0 494.38,228.0 494.38,246.0 290.0,364.0" fill="#3D0722" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,110.0 494.38,228.0 290.0,346.0 85.62,228.0" fill="#2B0518" fill-opacity="0.90" stroke="#FF0055" stroke-width="2.0"/><polygon points="290.0,151.3 422.85,228.0 290.0,304.7 157.15,228.0" fill="none" stroke="#FF0055" stroke-width="1.0" stroke-opacity="0.45" stroke-dasharray="5 4"/><circle cx="290.0" cy="228.0" r="5.5" fill="#FF0055"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/></circle><polyline points="494.38,228.0 528,214.0 585,214.0" fill="none" stroke="#FF0055" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="494.38" cy="228.0" r="3.8" fill="#FF0055"/>
+        <g>
+          <rect x="585" y="174" width="572" height="80" rx="6" fill="#090418" fill-opacity="0.92" stroke="#FF0055" stroke-width="1.5" stroke-opacity="0.75"/>
+          <rect x="585" y="174" width="6" height="80" rx="3" fill="#FF0055"/>
+          <text x="605" y="196" fill="#FF0055" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">LAYER 03 // POST-TRAINING &amp; REINFORCEMENT LEARNING</text>
+          <text x="605" y="220" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700">Full-Spectrum Adaptation &amp; Online RL</text>
+          <text x="605" y="241" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">Flow-Matching BC · FrameSample Memory · Offline RECAP/ACP · 3-Role Online RLToken</text>
+        </g><polygon points="85.62,162.0 290.0,280.0 290.0,298.0 85.62,180.0" fill="#02131C" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,280.0 494.38,162.0 494.38,180.0 290.0,298.0" fill="#072B3D" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.85"/><polygon points="290.0,44.0 494.38,162.0 290.0,280.0 85.62,162.0" fill="#041E2B" fill-opacity="0.90" stroke="#00F0FF" stroke-width="2.0"/><polygon points="290.0,85.3 422.85,162.0 290.0,238.7 157.15,162.0" fill="none" stroke="#00F0FF" stroke-width="1.0" stroke-opacity="0.45" stroke-dasharray="5 4"/><circle cx="290.0" cy="162.0" r="5.5" fill="#00F0FF"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle><polyline points="494.38,162.0 528,116.0 585,116.0" fill="none" stroke="#00F0FF" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="494.38" cy="162.0" r="3.8" fill="#00F0FF"/>
+        <g>
+          <rect x="585" y="76" width="572" height="80" rx="6" fill="#090418" fill-opacity="0.92" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.75"/>
+          <rect x="585" y="76" width="6" height="80" rx="3" fill="#00F0FF"/>
+          <text x="605" y="98" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">LAYER 04 // EMBODIED FOUNDATION MODELS</text>
+          <text x="605" y="122" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700">VLA · World-Action Models (WAM) · Robot-Use Agents</text>
+          <text x="605" y="143" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">Pi0.5 · Pi0 · GR00T-N1.7 · Action-Conditioned World Rollout &amp; Hierarchical Planning</text>
+        </g>
+
+  <!-- Upward Rising Energy Packet along 3D Isometric Spine -->
+  <circle cx="290.0" cy="368.0" r="5" fill="#FFFFFF" filter="url(#beamGlow)">
+    <animate attributeName="cy" values="368.0;156.0" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="1" y="1" width="1198" height="488" rx="14" fill="none" stroke="#BD00FF" stroke-opacity="0.38" stroke-width="2"/>
+</svg>
