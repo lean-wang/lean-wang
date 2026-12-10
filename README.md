@@ -7,7 +7,7 @@
 
 <!-- ANIMATED CYBER-TERMINAL READOUT -->
 <a href="https://github.com/embodied-dobot/dobot-nexus">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=960&lines=%3E+CURRENT+%40+DOBOT++%3A%3A+Embodied+Pre-Training+(VLA+%2F+WAM)+%26+Training+Frameworks;%3E+PREVIOUS+%40+iFLYTEK+%3A%3A+Large-Scale+LLM+Pre-Training+%26+Post-Training;%3E+ML_INFRA_CRAFT+++%3A%3A+PyTorch+FSDP2+%7C+Megatron-Core+%7C+Ray+Distributed+RL;%3E+CONTACT_CHANNEL++%3A%3A+2570549015%40qq.com+%2F%2F+Shanghai%2C+China" alt="Cyber Terminal Readout" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=960&lines=%3E+ALGORITHM_ENGINEER+%40+DOBOT+%3A%3A+Embodied+Pre-Training+(VLA%2FWAM)+%26+Training+Infra;%3E+PREVIOUS+%40+iFLYTEK+%3A%3A+Large-Scale+LLM+Pre-Training+%26+Post-Training;%3E+ML_INFRA_CRAFT+++%3A%3A+PyTorch+FSDP2+%7C+Megatron-Core+%7C+Ray+Distributed+RL;%3E+CONTACT_CHANNEL++%3A%3A+2570549015%40qq.com+%2F%2F+Shanghai%2C+China" alt="Cyber Terminal Readout" />
 </a>
 
 <br/>
@@ -57,8 +57,8 @@ identity:
   handle: "lean-wang (ikun)"
   email: "2570549015@qq.com"
   location: "Shanghai, China"
-  current_role: "Embodied Pre-training & Training Framework @ Dobot Robotics (越疆科技)"
-  previous_role: "LLM Pre-training & Post-training @ iFLYTEK (科大讯飞)"
+  current_role: "Algorithm Engineer (算法工程师 · 预训练 & 训练框架) @ Dobot Robotics (越疆科技)"
+  previous_role: "Algorithm Engineer (算法工程师 · LLM 预训练 & 后训练) @ iFLYTEK (科大讯飞)"
 
 focus_matrix:
   foundation_pretraining: >

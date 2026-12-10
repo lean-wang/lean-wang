@@ -30,7 +30,7 @@
   <rect x="200" y="66" width="6" height="150" rx="3" fill="#FF0055"/>
   <text x="220" y="92" fill="#FF4D88" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STAGE 01 // PREVIOUS @ iFLYTEK (科大讯飞)</text>
   <text x="220" y="120" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="17.2" font-weight="800">LLM Pre-Training &amp; Post-Training</text>
-  <text x="220" y="147" fill="#B8CBE0" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">大语言模型大规模预训练与后训练全链路研发</text>
+  <text x="220" y="147" fill="#B8CBE0" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">算法工程师 · 大语言模型预训练与后训练研发</text>
   <text x="220" y="173" fill="#8EAAC8" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ Foundation Pre-training &amp; MoE Compression</text>
   <text x="220" y="195" fill="#8EAAC8" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ SFT, Reinforcement Learning &amp; Alignment Infra</text>
 
@@ -53,7 +53,7 @@
   </circle>
   <text x="816" y="92" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STAGE 02 // CURRENT @ DOBOT (越疆科技)</text>
   <text x="804" y="120" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="17.2" font-weight="800">Embodied Pre-Training &amp; Training Infra</text>
-  <text x="804" y="147" fill="#D4EEFF" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">负责具身智能基座预训练与大规模训练框架搭建</text>
+  <text x="804" y="147" fill="#D4EEFF" font-family="'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">算法工程师 · 负责具身基座预训练与训练框架搭建</text>
   <text x="804" y="173" fill="#8FD0F0" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ VLA &amp; World-Action Models (WAM) Pre-training</text>
   <text x="804" y="195" fill="#8FD0F0" font-family="'SFMono-Regular', Consolas, 'PingFang SC', monospace" font-size="12">▸ Dobot Nexus Framework (FSDP2 / Online RL / RTC)</text>
 
