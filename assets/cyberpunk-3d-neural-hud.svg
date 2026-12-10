@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%">
+  <defs>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05020F"/>
+      <stop offset="55%" stop-color="#0B041E"/>
+      <stop offset="100%" stop-color="#04101E"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hudGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="390" rx="14" fill="url(#hudBg)"/>
+
+  <!-- Top Header -->
+  <polygon points="32,18 545,18 559,32 559,44 32,44" fill="#00FF9C" fill-opacity="0.13"/>
+  <rect x="32" y="18" width="4" height="26" fill="#00FF9C"/>
+  <text x="48" y="36" fill="#00FF9C" font-family="'SFMono-Regular', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.5">NEURAL COMMAND DECK // CAPABILITY RADAR &amp; LIVE EMBODIED PIPELINE</text>
+  <text x="1166" y="36" text-anchor="end" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">[ SIM_TO_REAL :: CLOSED_LOOP ]</text>
+
+  <!-- LEFT PANEL: 6-AXIS HOLOGRAPHIC RADAR -->
+  <rect x="32" y="60" width="414" height="306" rx="10" fill="#070314" fill-opacity="0.86" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.4"/>
+  <text x="50" y="84" fill="#FCEE0A" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">▸ SKILL_MATRIX // 6-DOF TELEMETRY</text>
+
+  <polygon points="239.0,196.94 262.43,210.47 262.43,237.53 239.0,251.06 215.57,237.53 215.57,210.47" fill="none" stroke="#00F0FF" stroke-opacity="0.2526" stroke-width="1.1"/><polygon points="239.0,169.88 285.87,196.94 285.87,251.06 239.0,278.12 192.13,251.06 192.13,196.94" fill="none" stroke="#00F0FF" stroke-opacity="0.3252" stroke-width="1.1"/><polygon points="239.0,142.0 310.01,183.0 310.01,265.0 239.0,306.0 167.99,265.0 167.99,183.0" fill="none" stroke="#00F0FF" stroke-opacity="0.4" stroke-width="1.1"/>
+  <line x1="239" y1="224" x2="239.0" y2="142.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/><line x1="239" y1="224" x2="310.01" y2="183.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/><line x1="239" y1="224" x2="310.01" y2="265.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/><line x1="239" y1="224" x2="239.0" y2="306.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/><line x1="239" y1="224" x2="167.99" y2="265.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/><line x1="239" y1="224" x2="167.99" y2="183.0" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Rotating Radar Scanner Sector -->
+  <g>
+    <path d="M 239 224 L 239 142 A 82 82 0 0 1 310.0 183.0 Z" fill="url(#sweepGrad)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 239 224" to="360 239 224" dur="4.8s" repeatCount="indefinite"/>
+  </g>
+
+  <polygon points="239.0,145.28 306.46,185.05 305.04,262.13 239.0,298.62 172.25,262.54 171.54,185.05" fill="#FF0055" fill-opacity="0.22" stroke="#00F0FF" stroke-width="2.2" filter="url(#hudGlow)"/>
+  <circle cx="239.0" cy="145.28" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/><circle cx="306.46" cy="185.05" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/><circle cx="305.04" cy="262.13" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/><circle cx="239.0" cy="298.62" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/><circle cx="172.25" cy="262.54" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/><circle cx="171.54" cy="185.05" r="4" fill="#FCEE0A" stroke="#FF0055" stroke-width="1.5"/>
+  <text x="239" y="126" text-anchor="middle" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">VLA / WAM Pretrain <tspan fill="#00F0FF">[0.96]</tspan></text><text x="324.01" y="181.0" text-anchor="start" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">FSDP2 / 4D</text><text x="324.01" y="195.0" text-anchor="start" fill="#FF4D88" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700">IDX::0.95</text><text x="324.01" y="263.0" text-anchor="start" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">RTC / CUDA</text><text x="324.01" y="277.0" text-anchor="start" fill="#FCEE0A" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700">IDX::0.93</text><text x="239" y="330" text-anchor="middle" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">Real-Robot Closed-Loop <tspan fill="#00FF9C">[0.91]</tspan></text><text x="153.99" y="263.0" text-anchor="end" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">Online RL</text><text x="153.99" y="277.0" text-anchor="end" fill="#DF80FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700">IDX::0.94</text><text x="153.99" y="181.0" text-anchor="end" fill="#E6F7FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">LLM / MoE</text><text x="153.99" y="195.0" text-anchor="end" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700">IDX::0.95</text>
+
+  <!-- RIGHT PANEL: LIVE 3D TENSOR -> ROBOT KINEMATICS STREAM -->
+  <rect x="466" y="60" width="702" height="306" rx="10" fill="#070314" fill-opacity="0.86" stroke="#FF0055" stroke-opacity="0.38" stroke-width="1.4"/>
+  <text x="486" y="84" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">▸ END-TO-END FLOW // PRE-TRAINED TOKENS → WORLD ROLLOUT → DUAL-ARM CONTROL</text>
+
+  <!-- Connecting Quantum Conduits with Animated Flowing Packets -->
+  <path d="M 605 202 L 705 202" fill="none" stroke="#00F0FF" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <path d="M 782 202 L 882 202" fill="none" stroke="#FF0055" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <path d="M 952 202 C 988 202, 1002 172, 1044 172" fill="none" stroke="#00FF9C" stroke-width="2.2" stroke-dasharray="6 4"/>
+
+  <circle r="4.5" fill="#00F0FF" filter="url(#hudGlow)">
+    <animateMotion path="M 605 202 L 705 202" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.5" fill="#FF0055" filter="url(#hudGlow)">
+    <animateMotion path="M 782 202 L 882 202" dur="1.2s" begin="-0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.5" fill="#00FF9C" filter="url(#hudGlow)">
+    <animateMotion path="M 952 202 C 988 202, 1002 172, 1044 172" dur="1.2s" begin="-0.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 3D Isometric Tensor Processing Blocks -->
+  
+        <g>
+          <polygon points="509.11,180.0 554.14,206.0 554.14,260.0 509.11,234.0" fill="#042233" fill-opacity="0.88" stroke="#00F0FF" stroke-width="1.6"/>
+          <polygon points="554.14,206.0 626.89,164.0 626.89,218.0 554.14,260.0" fill="#070312" fill-opacity="0.92" stroke="#00F0FF" stroke-width="1.6"/>
+          <polygon points="581.86,138.0 626.89,164.0 554.14,206.0 509.11,180.0" fill="#00F0FF" fill-opacity="0.24" stroke="#00F0FF" stroke-width="1.8"/>
+          <text x="568" y="280" text-anchor="middle" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">MULTIMODAL</text>
+          <text x="568" y="297" text-anchor="middle" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">Vision + Lang</text>
+        </g>
+        <g>
+          <polygon points="674.45,169.0 726.41,199.0 726.41,265.0 674.45,235.0" fill="#2E0518" fill-opacity="0.88" stroke="#FF0055" stroke-width="1.6"/>
+          <polygon points="726.41,199.0 809.55,151.0 809.55,217.0 726.41,265.0" fill="#070312" fill-opacity="0.92" stroke="#FF0055" stroke-width="1.6"/>
+          <polygon points="757.59,121.0 809.55,151.0 726.41,199.0 674.45,169.0" fill="#FF0055" fill-opacity="0.24" stroke="#FF0055" stroke-width="1.8"/>
+          <text x="742" y="280" text-anchor="middle" fill="#FF0055" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">VLA / WAM</text>
+          <text x="742" y="297" text-anchor="middle" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">Pretrain + RL</text>
+        </g>
+        <g>
+          <polygon points="858.84,181.0 900.41,205.0 900.41,259.0 858.84,235.0" fill="#292204" fill-opacity="0.88" stroke="#FCEE0A" stroke-width="1.6"/>
+          <polygon points="900.41,205.0 973.16,163.0 973.16,217.0 900.41,259.0" fill="#070312" fill-opacity="0.92" stroke="#FCEE0A" stroke-width="1.6"/>
+          <polygon points="931.59,139.0 973.16,163.0 900.41,205.0 858.84,181.0" fill="#FCEE0A" fill-opacity="0.24" stroke="#FCEE0A" stroke-width="1.8"/>
+          <text x="916" y="280" text-anchor="middle" fill="#FCEE0A" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">RTC ENGINE</text>
+          <text x="916" y="297" text-anchor="middle" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">50Hz Chunks</text>
+        </g>
+
+  <!-- Rightmost Holographic Wireframe Dual-Arm / Bimanual Robot Kinematic Node -->
+  <g transform="translate(1078, 196)">
+    <!-- Holographic Base Pad -->
+    <ellipse cx="0" cy="44" rx="48" ry="14" fill="#00FF9C" fill-opacity="0.10" stroke="#00FF9C" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <!-- Torso Spine -->
+    <line x1="0" y1="42" x2="0" y2="-32" stroke="#00F0FF" stroke-width="3.2"/>
+    <!-- Sensor Head -->
+    <rect x="-14" y="-50" width="28" height="16" rx="4" fill="#071A26" stroke="#00F0FF" stroke-width="1.8"/>
+    <line x1="-8" y1="-42" x2="8" y2="-42" stroke="#00FF9C" stroke-width="2.4">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </line>
+    <!-- Animated Articulated Dual Robotic Arms -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-5 0 -24; 6 0 -24; -5 0 -24" dur="2.8s" repeatCount="indefinite"/>
+      <polyline points="0,-24 -32,-6 -42,20" fill="none" stroke="#00FF9C" stroke-width="2.6"/>
+      <circle cx="-32" cy="-6" r="3.5" fill="#FCEE0A"/>
+      <path d="M -47 26 L -42 20 L -36 26" fill="none" stroke="#00FF9C" stroke-width="2"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="6 0 -24; -5 0 -24; 6 0 -24" dur="2.8s" repeatCount="indefinite"/>
+      <polyline points="0,-24 32,-8 42,20" fill="none" stroke="#FF0055" stroke-width="2.6"/>
+      <circle cx="32" cy="-8" r="3.5" fill="#FCEE0A"/>
+      <path d="M 37 26 L 42 20 L 48 26" fill="none" stroke="#FF0055" stroke-width="2"/>
+    </g>
+    <circle cx="0" cy="-24" r="4.5" fill="#FFFFFF"/>
+    <text x="0" y="84" text-anchor="middle" fill="#00FF9C" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">REAL ROBOT</text>
+    <text x="0" y="101" text-anchor="middle" fill="#9AB8D6" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">14D / 18D Loop</text>
+  </g>
+
+  <!-- Bottom Live Telemetry Readout Strip inside Right Panel -->
+  <rect x="486" y="318" width="662" height="32" rx="5" fill="#0B0620" stroke="#00F0FF" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="502" y="338" fill="#00F0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.2" font-weight="700">
+    [ PIPELINE_METRICS ]  ▸ PRECISION: BF16/FP32  ▸ HANDOFF_SEAM: ≤2.0°  ▸ ARTIFACT: SCHEMA_V2_SEALED
+  </text>
+
+  <rect x="1" y="1" width="1198" height="388" rx="14" fill="none" stroke="#00FF9C" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
